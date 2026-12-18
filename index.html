@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KROM Detailing — детейлинг-центр в Москве. Полировка кузова, керамика, защитная плёнка и химчистка. Посмотрите работы и рассчитайте стоимость ухода.">
+  <meta name="theme-color" content="#090909">
+  <title>KROM Detailing — детейлинг в Москве</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/porsche.webp" as="image">
+  <link rel="stylesheet" href="assets/fonts/figtree/font.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mobile.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M4 3h4l2 5-2.5 2a15 15 0 0 0 6.5 6.5l2-2.5 5 2v4c0 1-1 2-2 2C10 21 3 14 2 5c0-1 1-2 2-2Z"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  </svg>
+  <header id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="KROM Detailing, на главную"><img src="assets/krom.svg" width="158" height="30" alt="KROM"></a>
+      <nav id="nav" aria-label="Главное меню">
+        <a href="#services">Услуги</a>
+        <a href="#works">Наши работы</a>
+        <a href="#about">О центре</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="tel" href="tel:+70005550777"><svg aria-hidden="true"><use href="#phone"/></svg>+7 (000) 555-07-77</a>
+      <button class="outline" type="button" data-book>Записаться <svg aria-hidden="true"><use href="#diagonal"/></svg></button>
+      <button class="burger" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню"><i></i><i></i></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-label="Детейлинг и примеры работ">
+      <div class="scene" aria-hidden="true">
+        <div class="frames">
+          <div class="frame current"><img src="assets/porsche.webp" alt="" fetchpriority="high"></div>
+          <div class="frame"><img src="assets/bmw.webp" alt="" fetchpriority="low"></div>
+          <div class="frame"><img src="assets/amg.webp" alt="" fetchpriority="low"></div>
+        </div>
+      </div>
+      <div class="wrap stage">
+        <div class="pitch">
+          <h1><span><b>Детейлинг</b></span><span><b>в Москве<i>.</i></b></span></h1>
+          <p>Полировка, керамика и защита кузова плёнкой.<br>Химчистка и уход за салоном.</p>
+          <a class="ts-button" href="#calc">Рассчитать стоимость <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+        <div class="controls">
+          <div class="carousel" role="group" aria-label="Смена автомобиля">
+            <button type="button" class="round prev" aria-label="Предыдущий автомобиль"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" class="round next" aria-label="Следующий автомобиль"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <div class="counter" aria-hidden="true"><span id="number">01</span><div class="track"><i></i></div>03</div>
+          </div>
+          <a class="caption" href="#works" aria-live="polite">
+            <span><strong>Porsche 911 Turbo S</strong><small>Полировка и керамика</small></span>
+            <svg aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="services">
+      <h2 data-reveal>Услуги и цены</h2>
+      <div class="split" data-reveal>
+        <figure class="photo"><img src="assets/polish.webp" loading="lazy" alt="Мастер полирует капот Porsche машинкой с оранжевым кругом"></figure>
+        <div class="rows" id="service-list"></div>
+      </div>
+    </section>
+    <section id="works" class="block">
+      <div class="wrap">
+        <div class="line" data-reveal><h2>Наши работы</h2><div class="choices" id="models" role="group" aria-label="Показать работу"></div></div>
+        <article class="project" data-reveal>
+          <img id="result-photo" src="assets/porsche.webp" alt="Графитовый Porsche 911 Turbo S после полировки" loading="lazy">
+          <div class="result" aria-live="polite">
+            <h3 id="model"></h3>
+            <p id="description"></p>
+            <strong id="terms"></strong>
+            <a href="#calc" class="text-link" id="repeat">Рассчитать для себя <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="calc" class="block light">
+      <div class="wrap" data-reveal>
+        <h2>Расчёт стоимости</h2>
+        <div class="split">
+          <div>
+            <h3>Класс автомобиля</h3>
+            <div class="choices" id="classes" role="group" aria-label="Класс автомобиля">
+              <button type="button" aria-pressed="true">Седан / купе</button>
+              <button type="button" aria-pressed="false">Кроссовер</button>
+              <button type="button" aria-pressed="false">Внедорожник</button>
+            </div>
+            <div id="options"></div>
+          </div>
+          <div class="summary">
+            <h3>Предварительная стоимость</h3>
+            <output id="total" aria-live="polite"></output>
+            <p id="estimate">Точную цену согласуем после осмотра автомобиля, до начала работ.</p>
+            <button class="ts-button" data-book="estimate">Записаться <svg aria-hidden="true"><use href="#diagonal"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="wrap block">
+      <div class="split" data-reveal>
+        <h2>О центре</h2>
+        <p>Мы открыли KROM в Москве в 2018 году. В студии три отдельных бокса. В одном моем автомобили, во втором полируем кузов, а в третьем наносим покрытия и клеим плёнку. Так на свежем покрытии не оседает пыль от полировки.</p>
+      </div>
+      <figure class="photo" data-reveal><img src="assets/studio.webp" width="1672" height="941" loading="lazy" alt="Боксы KROM с линейным освещением и рабочими местами мастеров"></figure>
+    </section>
+    <section id="process" class="wrap block split" data-reveal>
+      <h2>Как проходит<br> визит</h2>
+      <ol>
+        <li><h3>Осмотр</h3><p>Вместе смотрим кузов под направленным светом. Отмечаем сколы и царапины на фотографиях, замеряем толщину лака.</p></li>
+        <li><h3>Согласование работ</h3><p>Показываем, какие дефекты можно убрать. Фиксируем цену и время выдачи в заказ-наряде.</p></li>
+        <li><h3>Уход и защита</h3><p>Очищаем поверхности и выполняем выбранные работы. На каждом этапе мастер делает фото для отчёта.</p></li>
+        <li><h3>Выдача автомобиля</h3><p>Проверяем результат вместе с вами. Передаём фотоотчёт и памятку по уходу за покрытием.</p></li>
+      </ol>
+    </section>
+    <section id="faq" class="wrap block split" data-reveal>
+      <h2>Вопросы</h2>
+      <div class="rows">
+        <details><summary>Чем плёнка отличается от керамики?</summary><p>Полиуретановая плёнка принимает на себя мелкие удары камней. Керамика придаёт блеск и облегчает мойку, но от сколов не защищает.</p></details>
+        <details><summary>Нужно ли мыть автомобиль перед визитом?</summary><p>Нет, подготовительная мойка входит в стоимость работ по кузову. Перед химчисткой просим забрать из салона личные вещи.</p></details>
+        <details><summary>Можно ли отполировать только одну деталь?</summary><p>Да. Мастер осмотрит деталь и предложит вариант локальной полировки. Если царапина дошла до краски, полностью убрать её полировкой не получится.</p></details>
+        <details><summary>Можно ли оставить машину на ночь?</summary><p>Да, на время длительных работ автомобиль остаётся в закрытом боксе под видеонаблюдением. Ключи храним в сейфе.</p></details>
+      </div>
+    </section>
+    <section class="block" id="contacts">
+      <div class="wrap split" data-reveal>
+        <div><h2>Контакты</h2><a class="big-phone" href="tel:+70005550777">+7 (000) 555-07-77</a></div>
+        <div><h3>Москва, проезд Хрома, 7</h3><p>Въезд со двора, чёрные ворота с вывеской KROM.</p><p>Ежедневно с 9:00 до 21:00</p>
+        <button class="ts-button" data-book>Записаться <svg aria-hidden="true"><use href="#diagonal"/></svg></button></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><img src="assets/krom.svg" width="120" alt="KROM"><span>© 2026 KROM Detailing. Проект для портфолио. Все данные вымышлены.</span><a class="round up" href="#home" aria-label="Наверх"><svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+  <dialog id="booking" aria-labelledby="book-title">
+    <button class="close round" aria-label="Закрыть"><svg aria-hidden="true"><use href="#x"/></svg></button>
+    <h2 id="book-title">Запись в центр</h2>
+    <form>
+      <p class="note">Демонстрационная форма. Данные не отправляются.</p>
+      <label>Услуга<select name="service" id="request"></select></label>
+      <p id="selection" hidden></p>
+      <label>Ваше имя<input name="client" maxlength="60" placeholder="Алексей" autocomplete="given-name" pattern=".*\S.*" required></label>
+      <label>Телефон<input name="phone" type="tel" placeholder="+7 (000) 000-00-00" autocomplete="tel" maxlength="22" required></label>
+      <button class="ts-button" type="submit">Проверить заявку <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </form>
+    <div class="confirmation" hidden>
+      <h3>Заявка подготовлена</h3>
+      <p id="recap"></p><p>Это демонстрация. Заявка не отправлена, время не забронировано.</p>
+      <button class="ts-button" id="edit">Изменить заявку</button>
+    </div>
+  </dialog>
+</body>
+</html>
